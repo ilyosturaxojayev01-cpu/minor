@@ -1,0 +1,27 @@
+{
+  "name": "profession-simulator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server/index.js"
+  },
+  "dependencies": {
+    "@react-three/drei": "9.96.5",
+    "@react-three/fiber": "8.15.19",
+    "@react-three/postprocessing": "2.16.2",
+    "postprocessing": "6.34.3",
+    "firebase": "10.12.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.160.1",
+    "nodemailer": "6.9.14"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.1",
+    "vite": "5.3.1"
+  }
+}

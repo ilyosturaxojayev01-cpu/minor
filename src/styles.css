@@ -1,0 +1,98 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:#0f172a;color:#e2e8f0}
+button{cursor:pointer;border:0;border-radius:10px;padding:10px 18px;font-size:15px;font-weight:600;background:#3b82f6;color:#fff}
+button:hover{filter:brightness(1.1)}button.ghost{background:#334155}button.red{background:#dc2626}button.green{background:#16a34a}
+input,select{width:100%;padding:11px;margin:6px 0;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#fff;font-size:15px}
+.page{min-height:100vh;padding:32px 20px;max-width:1000px;margin:auto}
+.box{background:#1e293b;border-radius:16px;padding:22px;margin:16px 0;box-shadow:0 4px 20px #0006}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.card{background:#1e293b;border:2px solid #334155;border-radius:16px;padding:18px;text-align:center;cursor:pointer;transition:.15s}
+.card:hover{transform:translateY(-4px)}.card.sel{border-color:#3b82f6;background:#1e3a5f}.card .e{font-size:44px}
+.err{color:#f87171;font-size:14px}.muted{color:#94a3b8;font-size:14px}
+.game{position:fixed;inset:0}.hud{position:absolute;pointer-events:none;inset:0}
+.hud>*{pointer-events:auto}
+.panel{position:absolute;background:#0f172acc;border-radius:14px;padding:14px;backdrop-filter:blur(6px)}
+.chat{left:16px;bottom:16px;width:min(460px,92vw);max-height:55vh;display:flex;flex-direction:column}
+.msgs{overflow:auto;flex:1;margin-bottom:8px}.m{margin:6px 0;padding:8px 10px;border-radius:10px;font-size:14px}
+.m.ai{background:#1d4ed8}.m.me{background:#334155;text-align:right}.m.warn{background:#b91c1c}
+.row{display:flex;gap:6px}
+.tasks{right:16px;top:16px;width:290px}.tasks li{margin:6px 0;font-size:14px}.tasks .done{color:#4ade80;text-decoration:line-through}
+.top{left:16px;top:16px}
+.paper{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(560px,94vw);background:#fffdf5;color:#1f2937;border-radius:6px;padding:30px;box-shadow:0 10px 40px #000a;font-family:Georgia,serif}
+.paper h2{text-align:center;margin-top:0}.sign{font-family:cursive;font-size:22px;border-bottom:1px solid #000;display:inline-block;min-width:180px}
+.modal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(420px,94vw)}
+
+/* ===== Aurora fon + shisha (glass) dizayn ===== */
+body{background:#050816}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(ellipse at 50% 130%,#0e2a4d 0%,#070b1f 55%,#03040d 100%)}
+.aurora .stars{position:absolute;inset:0;opacity:.8;animation:twinkle 6s ease-in-out infinite alternate;
+  background-image:radial-gradient(1px 1px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 90px 120px,#fff,transparent),radial-gradient(1px 1px at 160px 60px,#bfdbfe,transparent),radial-gradient(1px 1px at 60px 150px,#fff,transparent);
+  background-size:200px 180px}
+.aurora i{position:absolute;width:75vw;height:48vh;border-radius:50%;filter:blur(80px);opacity:.5;mix-blend-mode:screen;animation:drift 20s ease-in-out infinite alternate}
+.aurora i:nth-of-type(1){background:linear-gradient(90deg,#00ffa3,#00d4ff);top:-12vh;left:-15vw}
+.aurora i:nth-of-type(2){background:linear-gradient(90deg,#7c3aed,#22d3ee);top:4vh;right:-20vw;animation-duration:27s}
+.aurora i:nth-of-type(3){background:linear-gradient(90deg,#34d399,#a78bfa);top:16vh;left:15vw;animation-duration:33s;opacity:.38}
+.aurora i:nth-of-type(4){background:linear-gradient(90deg,#ec4899,#6366f1);top:28vh;right:5vw;animation-duration:38s;opacity:.22}
+.aurora b{position:absolute;top:-10vh;width:18vw;height:70vh;filter:blur(38px);opacity:.28;mix-blend-mode:screen;transform-origin:top;
+  background:linear-gradient(180deg,#5eead4,transparent 85%);animation:sway 14s ease-in-out infinite alternate}
+.aurora b:nth-of-type(1){left:10vw}.aurora b:nth-of-type(2){left:46vw;animation-duration:19s;background:linear-gradient(180deg,#a78bfa,transparent 85%)}
+.aurora b:nth-of-type(3){left:76vw;animation-duration:23s}
+@keyframes drift{0%{transform:translate(0,0) rotate(-6deg) scaleX(1)}50%{transform:translate(10vw,6vh) rotate(4deg) scaleX(1.3)}100%{transform:translate(-8vw,-3vh) rotate(-3deg) scaleX(.9)}}
+@keyframes sway{0%{transform:skewX(-14deg) scaleY(.85)}100%{transform:skewX(14deg) scaleY(1.15)}}
+@keyframes twinkle{0%{opacity:.35}100%{opacity:.95}}
+.box,.card{background:rgba(15,23,42,.55)!important;backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12)}
+.card:hover{border-color:#5eead4;box-shadow:0 0 28px #5eead455}.card.sel{border-color:#5eead4;background:rgba(20,70,90,.6)!important}
+h1{background:linear-gradient(90deg,#5eead4,#a78bfa,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.game{z-index:5;background:#000}
+
+/* ===== Xizmat guvohnomasi ===== */
+.idcard{left:16px;top:64px;width:310px;background:linear-gradient(135deg,#0f2a4a,#13294b)!important;border:1px solid #5eead4}
+.photo{width:54px;height:70px;background:#1e3a5f;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:30px;flex:none}
+.bar{height:6px;background:#334155;border-radius:4px;margin-top:6px}.bar>i{display:block;height:100%;background:#5eead4;border-radius:4px}
+.tasks li.done{color:#4ade80}
+
+/* ===== Mashina yordam yozuvi ===== */
+.hintbar{left:50%;bottom:16px;transform:translateX(-50%);max-width:min(760px,92vw);text-align:center;font-size:14px;border:1px solid #5eead4;pointer-events:none}
+
+/* ===== Telefon va planshet uchun moslashuv ===== */
+html,body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
+.game,.game *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.game input{-webkit-user-select:text;user-select:text}
+.hb2{bottom:64px}.hb3{bottom:112px}
+.radarp{right:16px;top:70px;width:230px}
+.mhide{display:none!important}
+.toast{left:50%;top:56px;transform:translateX(-50%);max-width:min(560px,92vw);cursor:pointer;z-index:6}
+.rotate{left:50%;top:50px;transform:translateX(-50%);max-width:92vw;text-align:center;border:1px solid #fbbf24;z-index:7}
+
+/* Sensorli boshqaruv */
+.tc{position:absolute;inset:0;pointer-events:none;z-index:4}
+.tc>*{pointer-events:auto}
+.tc-joy{position:absolute;left:calc(22px + env(safe-area-inset-left));bottom:calc(26px + env(safe-area-inset-bottom));width:132px;height:132px;border-radius:50%;background:rgba(15,23,42,.45);border:2px solid rgba(94,234,212,.55);touch-action:none;display:flex;align-items:center;justify-content:center}
+.tc-knob{width:58px;height:58px;border-radius:50%;background:rgba(94,234,212,.75);box-shadow:0 2px 10px #0008;pointer-events:none}
+.tc-btns{position:absolute;right:calc(18px + env(safe-area-inset-right));bottom:calc(26px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.tc-btn{width:60px;height:60px;border-radius:50%;padding:0;font-size:26px;background:rgba(15,23,42,.6);border:2px solid rgba(94,234,212,.6);touch-action:none}
+.tc-btn.big{width:76px;height:76px;font-size:32px}
+.tc-btn.on{background:#0d9488}.tc-btn.red{background:rgba(220,38,38,.8);border-color:#fca5a5}
+
+@media (max-width:900px),(pointer:coarse),(max-height:560px){
+  button{min-height:44px;padding:8px 14px}
+  .page{padding:18px 12px}
+  h1{font-size:26px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+  .panel{padding:10px;font-size:14px}
+  .top{left:8px;top:8px;right:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .top button{min-height:38px}
+  .idcard{left:8px;top:60px;width:min(320px,88vw);max-height:60vh;overflow:auto}
+  .tasks{right:8px;top:60px;width:min(320px,88vw);max-height:60vh;overflow:auto}
+  .chat{left:8px;right:8px;bottom:8px;width:auto;max-height:46vh;z-index:6}
+  .radarp{right:8px;top:104px;width:190px}
+  .hintbar{bottom:170px;max-width:92vw;font-size:13px}
+  .hb2{bottom:215px}.hb3{bottom:260px}
+  .modal{width:96vw!important;max-height:92vh!important;overflow:auto}
+  .paper{width:96vw;max-height:92vh;overflow:auto;padding:16px}
+  .modal button,.paper button{min-height:46px}
+}
+@media (max-height:520px) and (orientation:landscape){
+  .tc-joy{width:112px;height:112px;bottom:14px}.tc-btn{width:52px;height:52px;font-size:22px}.tc-btn.big{width:64px;height:64px}.tc-btns{bottom:14px;gap:8px}
+  .hintbar{bottom:130px}.hb2{bottom:172px}.hb3{bottom:214px}
+}
+@media (pointer:coarse){.chat input{font-size:16px}input,select{font-size:16px}} /* iOS da yozishda avtomatik kattalashtirmasligi uchun */
